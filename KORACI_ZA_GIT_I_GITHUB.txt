@@ -1,0 +1,76 @@
+ONLINE SALES ANALYSIS – KORACI
+
+1. Napravi GitHub repozitorijum:
+   Naziv: online_sales_analysis
+   Public
+   Nemoj dodavati README, .gitignore ili licencu.
+
+2. Otvori Git Bash u direktorijumu gde želiš projekat.
+
+3. Kloniraj repozitorijum:
+   git clone https://github.com/zemobog69/online_sales_analysis.git
+   cd online_sales_analysis
+
+4. Podesi Git:
+   git config --global user.name "Jovan Ivic"
+   git config --global user.email "zemobog69@gmail.com"
+
+5. Kopiraj početne datoteke u klonirani direktorijum.
+
+6. Prvi commit:
+   git add product.py product_manager.py main.py
+   git commit -m "Add initial product management functionality"
+   git push origin main
+
+7. Grana za uklanjanje proizvoda:
+   git checkout -b add-product-removal
+   # metod remove_product već postoji u pripremljenoj finalnoj verziji
+   git add product_manager.py
+   git commit -m "Add product removal functionality"
+   git push -u origin add-product-removal
+
+8. Povratak i spajanje:
+   git checkout main
+   git merge add-product-removal
+   git push origin main
+
+9. Grana za korpu:
+   git checkout -b add-cart-functionality
+   git add cart.py main.py
+   git commit -m "Add shopping cart functionality"
+   git push -u origin add-cart-functionality
+
+10. Povratak na main:
+    git checkout main
+
+11. Na main grani izmeni main.py, na primer naziv ili količinu proizvoda.
+    Zatim:
+    git add main.py
+    git commit -m "Update sample products in main script"
+
+12. Spoji granu sa korpom:
+    git merge add-cart-functionality
+
+    Ako se pojavi konflikt:
+    - otvori main.py;
+    - izbriši oznake <<<<<<<, ======= i >>>>>>>;
+    - sačuvaj finalnu verziju koja sadrži Cart funkcionalnost;
+    - zatim pokreni:
+      git add main.py
+      git commit -m "Resolve merge conflict in main script"
+
+13. Dodaj ostale datoteke:
+    git add .gitignore README.md git_url.txt
+    git commit -m "Add project documentation and gitignore"
+    git push origin main
+
+14. Provera:
+    git status
+
+    config.json i screenshots/ ne smeju se pojaviti među datotekama
+    spremnim za commit.
+
+15. U git_url.txt upiši puni link repozitorijuma:
+    https://github.com/zemobog69/online_sales_analysis
+
+16. Sačuvaj screenshotove u screenshots/ i napravi završni ZIP.

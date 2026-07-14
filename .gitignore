@@ -1,0 +1,23 @@
+# Poverljivi podaci
+config.json
+
+# Snimci ekrana
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# Python privremene datoteke
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtuelna okruženja
+venv/
+.venv/
+
+# Editor i sistemske datoteke
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
